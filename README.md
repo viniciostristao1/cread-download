@@ -8,13 +8,13 @@ App **privado**: exige código de acesso; o APK sozinho não gera nada.
 
 | | |
 |---|---|
-| Versão atual | **0.1.84** (build 85) |
-| Data | 06/12/2026 |
+| Versão atual | **0.2.0** (build 86) |
+| Data | 23/12/2026 |
 | Arquitetura | universal (arm64-v8a, armeabi-v7a, x86_64) |
-| Tamanho | ~64 MB |
+| Tamanho | ~65 MB |
 
 Link reserva (mesmo arquivo): https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread.apk
-Cópia com a versão no nome: [Cread-v0.1.84.apk](https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread-v0.1.84.apk) (na [release do APK](https://github.com/viniciostristao1/cread-download/releases/tag/latest)).
+Cópia com a versão no nome: [Cread-v0.2.0.apk](https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread-v0.2.0.apk) (na [release do APK](https://github.com/viniciostristao1/cread-download/releases/tag/latest)).
 
 A partir da 0.1.82 o app avisa sozinho quando sai versão nova.
 
@@ -22,7 +22,7 @@ A partir da 0.1.82 o app avisa sozinho quando sai versão nova.
 1. Baixe o `Cread.apk` no celular Android e abra o arquivo.
 2. Se pedir, permita "instalar apps desconhecidos".
 3. **Instale por cima** da versão antiga — **não desinstale**: livros, perfis, grifos e código de acesso ficam intactos.
-4. Confira a versão em **Configurações → Sobre** ("Versão X.Y.Z (build N)").
+4. Confira a versão no fim da aba **Perfil** ("Versão X.Y.Z (build N)").
 
 ## Backups de livros
-Releases de backup (zip para importar em Configurações → Backup → Importar) ficam marcadas como **pré-lançamento** — não são o app.
+Releases de backup (zip para abrir em Perfil → Trazer um livro) ficam marcadas como **pré-lançamento** — não são o app.
