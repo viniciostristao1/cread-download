@@ -8,13 +8,13 @@ App **privado**: exige código de acesso; o APK sozinho não gera nada.
 
 | | |
 |---|---|
-| Versão atual | **0.5.0** (build 92) |
+| Versão atual | **0.5.1** (build 93) |
 | Data | 26/12/2026 |
 | Arquitetura | universal (arm64-v8a, armeabi-v7a, x86_64) |
 | Tamanho | ~65 MB |
 
 Link reserva (mesmo arquivo): https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread.apk
-Cópia com a versão no nome: [Cread-v0.5.0.apk](https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread-v0.5.0.apk) (na [release do APK](https://github.com/viniciostristao1/cread-download/releases/tag/latest)).
+Cópia com a versão no nome: [Cread-v0.5.1.apk](https://github.com/viniciostristao1/cread-download/releases/download/latest/Cread-v0.5.1.apk) (na [release do APK](https://github.com/viniciostristao1/cread-download/releases/tag/latest)).
 
 A partir da 0.1.82 o app avisa sozinho quando sai versão nova.
 
